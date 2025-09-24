@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(190, 190, 190);
+}
+
+.nav1{
+  display: flex;
+  justify-content: right;
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+}
+
+.nav1 li{
+   padding: 1px;
+   color: brown;
+   padding-right:10px;
+   background-color: ;
+   margin-left: 40px;
+   padding: 10px;
+   width: 70px;
+   padding-right: 100px;
+}
+
+.nav1 a{
+    text-decoration: none;
+    color: rgb(255, 187, 0);
+    padding-right: px;
+}
+
+.center{
+   clear: both;
+   justify-items: center;\
+}
+
+.centercon{
+    justify-content: center;
+}
+
+.nav1 li:hover{
+    background-color: rgb(166, 167, 168);
+}
